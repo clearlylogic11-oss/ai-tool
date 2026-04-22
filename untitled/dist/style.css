@@ -1,0 +1,142 @@
+:root {
+  --bg: #070a0f;
+  --panel: #0d1117;
+  --text: #e6edf3;
+  --muted: #7d8590;
+  --accent: #58a6ff;
+  --border: rgba(255,255,255,0.06);
+}
+
+/* 🔹 base */
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #0a0f18, #070a0f);
+  font-family: ui-monospace, Menlo, monospace;
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* 🔹 app container */
+.app {
+  width: 900px;
+  height: 92vh;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* 🔹 output */
+#output {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* 🔹 user input line */
+.user {
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.user.command {
+  color: var(--accent);
+}
+
+/* 🔹 AI output */
+.ai {
+  margin-bottom: 16px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+/* 🔥 judge = sharp */
+.ai.judge {
+  color: #ff7b72;
+  font-weight: 500;
+}
+
+/* 🔥 next = highlighted */
+.ai.next {
+  color: #7ee787;
+  font-weight: 600;
+}
+
+/* 🔥 plan = structured */
+.ai.plan {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--border);
+  padding: 12px 14px;
+  border-radius: 8px;
+}
+
+/* plan text */
+.ai.plan pre {
+  margin: 0;
+  font-family: inherit;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* 🔹 footer input area */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 16px 18px;
+}
+
+/* 🔹 input row */
+.input-wrap {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 15px;
+}
+
+/* 🔹 subtle prompt */
+.prompt {
+  color: rgba(255,255,255,0.25);
+}
+
+/* 🔹 input stack */
+.input-stack {
+  position: relative;
+  flex: 1;
+}
+
+/* 🔹 ghost autocomplete */
+#ghost {
+  position: absolute;
+  color: rgba(255,255,255,0.2);
+  pointer-events: none;
+}
+
+/* 🔹 actual input */
+#input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text);
+  font: inherit;
+}
+
+/* 🔹 placeholder */
+#input::placeholder {
+  color: rgba(255,255,255,0.35);
+}
+
+/* 🔹 subtle focus glow */
+.input-wrap:focus-within {
+  box-shadow: 0 0 0 1px rgba(88,166,255,0.25),
+              0 0 25px rgba(88,166,255,0.06);
+  border-radius: 6px;
+}

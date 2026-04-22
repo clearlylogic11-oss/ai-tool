@@ -1,0 +1,39 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>signal engine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+  <div class="header">Ask anything</div>
+
+  <div id="output">
+ 
+    <div class="ai">type /help</div>
+  </div>
+
+  <div class="footer">
+    <div id="suggestions" class="hidden"></div>
+
+    <div class="input-wrap">
+      <div class="prompt">›</div>
+
+      <div class="input-stack">
+        <div id="ghost"></div>
+        <input
+          id="input"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="type a command..."
+        />
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
